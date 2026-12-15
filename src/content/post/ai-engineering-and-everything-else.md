@@ -35,7 +35,7 @@ This brief post is intended to open as an introduction to a few posts I will wri
 the impacts these tools (all technologies are tools) will have and are having on the industries of which I am a part, i.e. technology and
 those which heavily use technology.
 
-I might not quite stick to the list of content laid out below, but will follow it as guidelines (to quote [Captain Barbosa, "it's more like guidelines than actual rules!"](https://www.youtube.com/watch?v=k9ojK9Q_ARE).
+I might not quite stick to the list of content laid out below, but will follow it as guidelines (to quote [Captain Barbosa, "it's more like guidelines than actual rules!"](https://www.youtube.com/watch?v=k9ojK9Q_ARE)).
 
 * [Will AI eliminate engineering?](/2026/12/02/will-ai-eliminate-engineering/)
 * [Why is 15% the magic number for AI and tech companies?](/2026/12/10/why-is-15-the-magic-number-and-what-does-it-have-to-do-with-ai/)
