@@ -16,7 +16,7 @@ Welcome back.
 It has been almost three and a half years since I posted. I have had many great inspirations for posts,
 but sometimes work and other responsibilities simply got too busy to deal with it.
 
-Those years have been earthshattering in the technology world, as the release of ChatGPT slightly before then
+Those years have been earth-shattering in the technology world, as the release of ChatGPT slightly before then
 made the world at large suddenly aware of some of the capabilities of AI. The esoteric terms of "Large Language Models"
 and "Generative Pre-trained Transformer" and "training and inference" became widely known outside of the narrow group of researchers
 who dealt with them before.
@@ -37,9 +37,9 @@ those which heavily use technology.
 
 I might not quite stick to the list of content laid out below, but will follow it as guidelines (to quote [Captain Barbosa, "it's more like guidelines than actual rules!"](https://www.youtube.com/watch?v=k9ojK9Q_ARE).
 
-* Will AI eliminate engineering?
-* Why is 15% the magic number for AI and tech companies?
-* What do robot coffee machines have to do with offshore engineering and AI?
+* [Will AI eliminate engineering?](/2026/12/02/will-ai-eliminate-engineering/)
+* [Why is 15% the magic number for AI and tech companies?](/2026/12/10/why-is-15-the-magic-number-and-what-does-it-have-to-do-with-ai/)
+* [What do robot coffee machines have to do with offshore engineering and AI?](/2026/12/15/what-do-coffee-machines-have-to-do-with-ai-and-offshore-engineering/)
 * What do mugs tell us about who is an AI engineer?
 
 A few more still are in the works.
